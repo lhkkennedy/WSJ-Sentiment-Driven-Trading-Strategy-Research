@@ -16,7 +16,7 @@ This repository contains our team's submission for Project B: Cross-Sectional Se
 * **Out-of-Sample Test:** 2022-01-01 to 2023-12-31
 
 ## Repository Structure
-* `notebooks/`: Jupyter notebooks for data processing, NLP modeling, and backtesting.
+* `notebooks/`: Jupyter notebooks for data processing, NLP modeling, and backtesting. *ALSO CONTAINS THE INPUTS REQUIRED TO RUN THEM*
 * `data/`: Raw WSJ and S&P 500 datasets.
 * `results/`: Visualization outputs and performance charts.
 
