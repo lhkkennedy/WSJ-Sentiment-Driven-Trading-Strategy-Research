@@ -26,9 +26,12 @@ Thumbs.db
 
 # Keep raw source data out of git
 data/processed/finbert_outputs/*.parquet
-data/raw/sp500_daily.csv
+
 
 # Keep folders
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 !outputs/.gitkeep
+
+*.mp4
+*.png
